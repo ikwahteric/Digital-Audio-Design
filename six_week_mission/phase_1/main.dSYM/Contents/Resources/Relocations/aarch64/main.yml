@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/wutuwang2010/Downloads/digital_audio_design/six_week_mission/phase_1/main'
+relocations:     []
+...
